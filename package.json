@@ -11,7 +11,7 @@
 		"preview": "vp preview",
 		"build": "vp build",
 		"deploy": "void deploy --platform cloudflare",
-		"upload": "wrangler preview --config dist/ssr/wrangler.json",
+		"upload": "void deploy --platform cloudflare --preview \"$(printf %s \"${WORKERS_CI_BRANCH:-$(git branch --show-current)}\" | tr A-Z a-z | sed -E 's/[^a-z0-9]+/-/g; s/^-+//' | cut -c1-36 | sed -E 's/-+$//')\"",
 		"prepare": "concurrently --group --prefix-colors 'auto' 'pnpm:prepare:*'",
 		"prepare:hooks": "vp config --no-agent",
 		"lint": "concurrently --group --prefix-colors 'auto' 'pnpm:lint:*'",

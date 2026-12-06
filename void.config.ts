@@ -14,6 +14,7 @@ export default defineConfig({
 			enabled: true,
 			head_sampling_rate: 1,
 		},
+		preview_urls: true,
 		previews: {},
 		routes: [
 			{
