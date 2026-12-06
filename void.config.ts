@@ -15,6 +15,7 @@ export default defineConfig({
 			head_sampling_rate: 1,
 		},
 		preview_urls: true,
+		previews: {},
 		routes: [
 			{
 				pattern: 'weather.thasmo.dev',
