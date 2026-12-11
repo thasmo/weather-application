@@ -10,8 +10,6 @@
 		"dev": "vp dev",
 		"preview": "vp preview",
 		"build": "vp build",
-		"deploy": "void deploy --platform cloudflare",
-		"upload": "wrangler preview --config dist/ssr/wrangler.json",
 		"prepare": "concurrently --group --prefix-colors 'auto' 'pnpm:prepare:*'",
 		"prepare:hooks": "vp config --no-agent",
 		"lint": "concurrently --group --prefix-colors 'auto' 'pnpm:lint:*'",
