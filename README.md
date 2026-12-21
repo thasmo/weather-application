@@ -37,7 +37,7 @@ pnpm dev
 # Build for production
 pnpm build
 
-# Preview production build
+# Deploy a Cloudflare preview (used by Workers Builds)
 pnpm preview
 ```
 
